@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="ePortfolio of Pranil Kuikel Upadhaya — Web Development Module"/>
+  <title>Pranil Kuikel Upadhaya | ePortfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar navbar-expand-lg pk-nav sticky-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand pk-brand" href="#">
+        <span class="brand-initials">PK</span>
+        Pranil K. Upadhaya
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks">
+        <span class="toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link pk-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link pk-link" href="#fullstack">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link pk-link" href="#html-sec">HTML</a></li>
+          <li class="nav-item"><a class="nav-link pk-link" href="#css-sec">CSS</a></li>
+          <li class="nav-item"><a class="nav-link pk-link" href="#bootstrap-sec">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link pk-link" href="#js-sec">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero" class="pk-hero">
+    <div class="hero-shapes">
+      <div class="shape s1"></div>
+      <div class="shape s2"></div>
+      <div class="shape s3"></div>
+    </div>
+    <div class="container hero-inner text-center">
+      <div class="hero-badge">Web Development · ePortfolio 2026</div>
+      <h1 class="hero-name">Pranil Kuikel<br><span class="name-accent">Upadhaya</span></h1>
+      <p class="hero-sub">A showcase of my understanding of <strong>Full Stack Development</strong>, <strong>HTML</strong>, <strong>CSS</strong>, <strong>Bootstrap</strong> &amp; <strong>JavaScript</strong> as part of the Web Development module.</p>
+      <div class="hero-chips">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">Bootstrap 5</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Full Stack Dev</span>
+      </div>
+      <a href="#fullstack" class="btn pk-btn-main mt-4">Explore Portfolio</a>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 1 — FULL STACK DEVELOPMENT
+  ══════════════════════════════════════ -->
+  <section id="fullstack" class="pk-section">
+    <div class="container">
+      <div class="sec-label-wrap">
+        <span class="sec-num">01</span>
+        <span class="sec-tag">Section One</span>
+      </div>
+      <h2 class="sec-title">What is Full Stack Development?</h2>
+      <p class="sec-intro">Full stack development refers to the practice of working across both the <strong>front end</strong> (what users see) and the <strong>back end</strong> (server, database, application logic) of a web application. A full stack developer is comfortable at every layer of the stack.</p>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="info-card hover-card">
+            <div class="ic-icon">🖥️</div>
+            <h5>Front End</h5>
+            <p>The client-side layer built with HTML, CSS, and JavaScript. It handles everything the user sees and interacts with — layout, styling, forms, animations, and dynamic content.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card hover-card">
+            <div class="ic-icon">⚙️</div>
+            <h5>Back End</h5>
+            <p>The server-side layer that processes requests, applies business logic, and communicates with databases. Common technologies include Node.js, Python (Django/Flask), PHP, and Java.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card hover-card">
+            <div class="ic-icon">🗄️</div>
+            <h5>Database</h5>
+            <p>Persistent storage for application data. Relational databases (MySQL, PostgreSQL) use structured tables; NoSQL databases (MongoDB) store flexible document-style data.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-diagram mt-5">
+        <h5 class="text-center mb-4">The Full Stack at a Glance</h5>
+        <div class="stack-layers">
+          <div class="stack-layer sl-front">
+            <span class="sl-label">Front End</span>
+            <span class="sl-tech">HTML &bull; CSS &bull; JavaScript &bull; Bootstrap</span>
+          </div>
+          <div class="stack-arrow">&#8597;</div>
+          <div class="stack-layer sl-api">
+            <span class="sl-label">API / Server</span>
+            <span class="sl-tech">Node.js &bull; Express &bull; REST &bull; HTTP</span>
+          </div>
+          <div class="stack-arrow">&#8597;</div>
+          <div class="stack-layer sl-db">
+            <span class="sl-label">Database</span>
+            <span class="sl-tech">MySQL &bull; MongoDB &bull; PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="doc-row mt-4">
+        <a href="assets/docs/Full Stack Development.pdf" class="doc-pill" target="_blank">
+          <span class="doc-pill-icon">📄</span> Full Stack Development Report (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 2 — HTML
+  ══════════════════════════════════════ -->
+  <section id="html-sec" class="pk-section alt-bg">
+    <div class="container">
+      <div class="sec-label-wrap">
+        <span class="sec-num">02</span>
+        <span class="sec-tag">Section Two</span>
+      </div>
+      <h2 class="sec-title">HTML</h2>
+      <p class="sec-intro">HTML (HyperText Markup Language) is the backbone of every web page. It defines the structure and meaning of content using <strong>semantic elements</strong>. Good HTML is accessible, well-structured, and describes the purpose of each piece of content — not just its appearance.</p>
+
+      <div class="row g-4 align-items-center mt-2">
+        <div class="col-lg-6">
+          <h5 class="sub-heading">Key Concepts Demonstrated</h5>
+          <ul class="pk-list">
+            <li><strong>Semantic elements</strong> — using <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;fieldset&gt;</code>, <code>&lt;section&gt;</code> correctly</li>
+            <li><strong>Form elements</strong> — <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;label&gt;</code> with proper <code>for</code> / <code>id</code> linking</li>
+            <li><strong>HTML5 validation</strong> — <code>required</code>, <code>type="email"</code>, <code>minlength</code>, <code>pattern</code></li>
+            <li><strong>Accessibility</strong> — <code>aria-label</code>, logical tab order, descriptive placeholders</li>
+            <li><strong>Metadata</strong> — <code>&lt;meta charset&gt;</code>, viewport, description</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="demo-preview-card">
+            <div class="dpc-header">
+              <span class="dpc-dot red"></span>
+              <span class="dpc-dot amber"></span>
+              <span class="dpc-dot green"></span>
+              <span class="dpc-title">html-demo.html</span>
+            </div>
+            <div class="dpc-body">
+              <p class="dpc-desc">A fully semantic <strong>student registration form</strong> featuring grouped fieldsets, accessible labels, HTML5 input types and built-in browser validation.</p>
+              <a href="assets/html-demo/html-demo.html" class="btn pk-btn-demo" target="_blank">Open Live Demo →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="doc-row mt-4">
+        <a href="assets/docs/HTML.pdf" class="doc-pill" target="_blank">
+          <span class="doc-pill-icon">📄</span> HTML Report (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 3 — CSS
+  ══════════════════════════════════════ -->
+  <section id="css-sec" class="pk-section">
+    <div class="container">
+      <div class="sec-label-wrap">
+        <span class="sec-num">03</span>
+        <span class="sec-tag">Section Three</span>
+      </div>
+      <h2 class="sec-title">CSS</h2>
+      <p class="sec-intro">CSS (Cascading Style Sheets) controls the visual presentation of HTML. Modern CSS offers powerful layout tools like <strong>Flexbox</strong> and <strong>Grid</strong>, plus rich interactivity through <strong>transitions</strong>, <strong>transforms</strong>, and <strong>animations</strong> — all without a line of JavaScript.</p>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-3">
+          <div class="css-feature-card hover-card">
+            <div class="cfc-icon">🎨</div>
+            <h6>Custom Properties</h6>
+            <p>CSS variables (<code>--var</code>) for consistent theming across the entire stylesheet.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="css-feature-card hover-card">
+            <div class="cfc-icon">📐</div>
+            <h6>Flexbox Layout</h6>
+            <p>Flexible one-dimensional layouts for aligning and distributing space between items.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="css-feature-card hover-card">
+            <div class="cfc-icon">✨</div>
+            <h6>Transitions &amp; Transforms</h6>
+            <p>Smooth <code>transform: scale()</code>, <code>rotate()</code>, and <code>translateY()</code> on hover for interactive feedback.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="css-feature-card hover-card">
+            <div class="cfc-icon">🌈</div>
+            <h6>Gradients &amp; Shadows</h6>
+            <p>Linear and radial gradients, layered box-shadows for depth and visual polish.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-preview-card mt-4">
+        <div class="dpc-header">
+          <span class="dpc-dot red"></span><span class="dpc-dot amber"></span><span class="dpc-dot green"></span>
+          <span class="dpc-title">css-demo.html</span>
+        </div>
+        <div class="dpc-body">
+          <p class="dpc-desc">A product card grid demonstrating <strong>CSS Flexbox</strong>, custom properties, gradient backgrounds, multi-layer <strong>hover transforms</strong> (scale, lift, rotate icon), and a full-card overlay reveal.</p>
+          <a href="assets/css-demo/css-demo.html" class="btn pk-btn-demo" target="_blank">Open Live Demo →</a>
+        </div>
+      </div>
+
+      <div class="doc-row mt-4">
+        <a href="assets/docs/CSS.pdf" class="doc-pill" target="_blank">
+          <span class="doc-pill-icon">📄</span> CSS Report (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 4 — BOOTSTRAP
+  ══════════════════════════════════════ -->
+  <section id="bootstrap-sec" class="pk-section alt-bg">
+    <div class="container">
+      <div class="sec-label-wrap">
+        <span class="sec-num">04</span>
+        <span class="sec-tag">Section Four</span>
+      </div>
+      <h2 class="sec-title">Bootstrap Framework</h2>
+      <p class="sec-intro">Bootstrap is a popular open-source CSS framework that speeds up responsive web development. It provides a <strong>12-column grid system</strong>, pre-built components (navbars, cards, modals, badges), and utility classes for spacing, colour, and layout — all mobile-first.</p>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-6">
+          <div class="info-card hover-card h-100">
+            <div class="ic-icon">📱</div>
+            <h5>Responsive Grid</h5>
+            <p>Bootstrap's grid uses flexbox under the hood with 12 columns. Classes like <code>col-md-6 col-lg-4</code> control how many columns an element spans at each breakpoint (sm, md, lg, xl).</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="info-card hover-card h-100">
+            <div class="ic-icon">🧩</div>
+            <h5>Components &amp; Utilities</h5>
+            <p>Ready-made components like navbars, cards, badges, and buttons; utility classes like <code>d-flex</code>, <code>text-center</code>, <code>gap-3</code>, and <code>py-5</code> replace repetitive custom CSS.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-preview-card mt-4">
+        <div class="dpc-header">
+          <span class="dpc-dot red"></span><span class="dpc-dot amber"></span><span class="dpc-dot green"></span>
+          <span class="dpc-title">bootstrap-demo.html</span>
+        </div>
+        <div class="dpc-body">
+          <p class="dpc-desc">A responsive <strong>team profile page</strong> built entirely with Bootstrap 5 — showcasing the grid system, sticky navbar, badge components, card layout, and utility spacing classes.</p>
+          <a href="assets/bootstrap-demo/bootstrap-demo.html" class="btn pk-btn-demo" target="_blank">Open Live Demo →</a>
+        </div>
+      </div>
+
+      <div class="doc-row mt-4">
+        <a href="assets/docs/Bootstrap Framework.pdf" class="doc-pill" target="_blank">
+          <span class="doc-pill-icon">📄</span> Bootstrap Framework Report (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION 5 — JAVASCRIPT
+  ══════════════════════════════════════ -->
+  <section id="js-sec" class="pk-section">
+    <div class="container">
+      <div class="sec-label-wrap">
+        <span class="sec-num">05</span>
+        <span class="sec-tag">Section Five</span>
+      </div>
+      <h2 class="sec-title">JavaScript</h2>
+      <p class="sec-intro">JavaScript is the programming language of the web. It makes pages <strong>dynamic and interactive</strong> — responding to user events, manipulating the DOM in real time, performing calculations, and communicating with servers. It runs directly in the browser with no installation required.</p>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="info-card hover-card">
+            <div class="ic-icon">🎯</div>
+            <h5>DOM Manipulation</h5>
+            <p>Selecting and modifying HTML elements in real time using <code>document.getElementById()</code>, <code>textContent</code>, and <code>style</code> properties.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card hover-card">
+            <div class="ic-icon">🖱️</div>
+            <h5>Event Handling</h5>
+            <p>Listening for user actions (click, keydown, input) with <code>addEventListener()</code> and responding with custom logic and UI updates.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="info-card hover-card">
+            <div class="ic-icon">📅</div>
+            <h5>Date &amp; Logic</h5>
+            <p>Using the built-in <code>Date</code> object to perform date arithmetic — calculating years, months, and days between two dates programmatically.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-preview-card mt-4">
+        <div class="dpc-header">
+          <span class="dpc-dot red"></span><span class="dpc-dot amber"></span><span class="dpc-dot green"></span>
+          <span class="dpc-title">javascript-demo.html — Age Calculator</span>
+        </div>
+        <div class="dpc-body">
+          <p class="dpc-desc">An interactive <strong>Age Calculator</strong> built with vanilla JavaScript. Enter a date of birth and instantly see your exact age in years, months, and days — plus total days lived, weeks, the day of the week you were born, and a countdown to your next birthday. Demonstrates DOM manipulation, event handling, and JavaScript's <code>Date</code> API.</p>
+          <a href="assets/javascript-demo/javascript-demo.html" class="btn pk-btn-demo" target="_blank">Open Live Demo →</a>
+        </div>
+      </div>
+
+      <div class="doc-row mt-4">
+        <a href="assets/docs/JavaScript.pdf" class="doc-pill" target="_blank">
+          <span class="doc-pill-icon">📄</span> JavaScript Report (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="pk-footer">
+    <div class="container text-center">
+      <div class="footer-name">Pranil Kuikel Upadhaya</div>
+      <p class="footer-note">Web Development Module &bull; ePortfolio Assignment &bull; &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

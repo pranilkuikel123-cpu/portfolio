@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Demo — Student Registration | Pranil K. Upadhaya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--teal:#0d9488;--teal-lt:#14b8a6;--teal-pale:#ccfbf1;--indigo:#4f46e5;--ink:#0f172a;--muted:#64748b;--border:#e2e8f0;--bg:#f8fafc;--ff-h:'Nunito',sans-serif;--ff-b:'Space Grotesk',sans-serif}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:var(--ff-b);background:var(--bg);color:var(--ink);min-height:100vh}
+    header{background:#fff;border-bottom:1.5px solid var(--border);padding:16px 24px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+    .h-logo{font-family:var(--ff-h);font-weight:800;font-size:1rem;color:var(--teal);display:flex;align-items:center;gap:9px}
+    .h-dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--indigo))}
+    .back-link{font-size:.82rem;font-weight:600;color:var(--muted);background:var(--bg);border:1.5px solid var(--border);padding:6px 16px;border-radius:8px;text-decoration:none;transition:color .2s,border-color .2s}
+    .back-link:hover{color:var(--teal);border-color:var(--teal-pale)}
+    main{max-width:580px;margin:48px auto;padding:0 20px 60px}
+    .form-card{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:36px;box-shadow:0 4px 20px rgba(0,0,0,.07);position:relative;overflow:hidden}
+    .form-card::before{content:'';position:absolute;top:-50px;right:-50px;width:180px;height:180px;background:radial-gradient(circle,rgba(13,148,136,.15),transparent 70%);pointer-events:none}
+    .form-tag{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--teal);background:var(--teal-pale);border:1px solid rgba(13,148,136,.2);padding:4px 12px;border-radius:20px;display:inline-block;margin-bottom:14px}
+    h2{font-family:var(--ff-h);font-size:1.6rem;font-weight:800;color:var(--ink);margin-bottom:4px;letter-spacing:-.4px}
+    .form-desc{font-size:.85rem;color:var(--muted);margin-bottom:26px;line-height:1.6}
+    fieldset{border:1.5px solid var(--border);border-radius:12px;padding:20px;margin-bottom:18px;transition:border-color .3s}
+    fieldset:focus-within{border-color:rgba(13,148,136,.5);background:rgba(13,148,136,.015)}
+    legend{font-family:var(--ff-h);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--teal);padding:0 8px}
+    label{display:block;font-size:.82rem;font-weight:600;color:var(--muted);margin-bottom:5px;margin-top:14px}
+    label:first-of-type{margin-top:0}
+    input,select,textarea{width:100%;padding:10px 13px;background:#f8fafc;border:1.5px solid var(--border);border-radius:9px;font-size:.9rem;font-family:var(--ff-b);color:var(--ink);transition:border-color .25s,box-shadow .25s,background .25s}
+    input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal);background:#fff;box-shadow:0 0 0 3px rgba(13,148,136,.12)}
+    .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .radio-g{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+    .radio-g label{display:flex;align-items:center;gap:7px;margin:0;font-weight:500;cursor:pointer;padding:8px 14px;border:1.5px solid var(--border);border-radius:9px;transition:border-color .2s,background .2s,transform .2s}
+    .radio-g label:hover{border-color:var(--teal-pale);background:rgba(13,148,136,.04);transform:translateY(-1px)}
+    .radio-g input{width:auto;accent-color:var(--teal)}
+    textarea{resize:vertical;min-height:80px}
+    .submit-btn{width:100%;padding:13px;background:linear-gradient(90deg,var(--teal),var(--teal-lt));color:#fff;border:none;border-radius:10px;font-size:.97rem;font-weight:700;font-family:var(--ff-b);cursor:pointer;margin-top:8px;transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s,filter .2s;box-shadow:0 4px 18px rgba(13,148,136,.35)}
+    .submit-btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 10px 28px rgba(13,148,136,.5);filter:brightness(1.06)}
+    .submit-btn:active{transform:scale(.98)}
+    .note{font-size:.75rem;color:var(--muted);text-align:center;margin-top:10px}
+    footer{text-align:center;padding:18px;font-size:.78rem;color:var(--muted);border-top:1.5px solid var(--border);margin-top:20px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="h-logo"><div class="h-dot"></div>HTML Demo &mdash; Pranil K. Upadhaya</div>
+    <a href="../../index.html" class="back-link">&larr; Back to Portfolio</a>
+  </header>
+  <main>
+    <div class="form-card">
+      <span class="form-tag">Section 02 &mdash; HTML</span>
+      <h2>Student Registration</h2>
+      <p class="form-desc">This page demonstrates semantic HTML5 structure using <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, correct <code>for/id</code> label linking, HTML5 input types, and built-in browser validation.</p>
+      <form action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Personal Details</legend>
+          <div class="row2">
+            <div>
+              <label for="fname">First Name *</label>
+              <input type="text" id="fname" name="first_name" placeholder="e.g. Pranil" required autocomplete="given-name"/>
+            </div>
+            <div>
+              <label for="lname">Last Name *</label>
+              <input type="text" id="lname" name="last_name" placeholder="e.g. Upadhaya" required autocomplete="family-name"/>
+            </div>
+          </div>
+          <label for="dob">Date of Birth *</label>
+          <input type="date" id="dob" name="dob" required/>
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+44 7700 000000" autocomplete="tel"/>
+          <label>Gender</label>
+          <div class="radio-g" role="group" aria-label="Gender">
+            <label><input type="radio" name="gender" value="male"/> Male</label>
+            <label><input type="radio" name="gender" value="female"/> Female</label>
+            <label><input type="radio" name="gender" value="other"/> Prefer not to say</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Account Details</legend>
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@university.ac.uk" required autocomplete="email"/>
+          <label for="student-id">Student ID *</label>
+          <input type="text" id="student-id" name="student_id" placeholder="e.g. S12345678" required pattern="S\d{8}" title="Must start with S followed by 8 digits"/>
+          <label for="course">Course *</label>
+          <select id="course" name="course" required>
+            <option value="">-- Select your course --</option>
+            <option value="cs">BSc Computer Science</option>
+            <option value="se">BSc Software Engineering</option>
+            <option value="it">BSc Information Technology</option>
+            <option value="other">Other</option>
+          </select>
+          <label for="year">Year of Study</label>
+          <select id="year" name="year">
+            <option value="">-- Select year --</option>
+            <option value="1">Year 1</option>
+            <option value="2">Year 2</option>
+            <option value="3">Year 3</option>
+          </select>
+        </fieldset>
+        <fieldset>
+          <legend>Additional Information</legend>
+          <label for="bio">Short Bio</label>
+          <textarea id="bio" name="bio" placeholder="Tell us a little about yourself and your interests..."></textarea>
+          <label><input type="checkbox" name="terms" required style="width:auto;margin-right:7px"/> I agree to the terms and conditions *</label>
+        </fieldset>
+        <button type="submit" class="submit-btn">Register Now</button>
+        <p class="note">Fields marked * are required. Data is not actually submitted.</p>
+      </form>
+    </div>
+  </main>
+  <footer>HTML Demo &mdash; ePortfolio &mdash; Pranil Kuikel Upadhaya &mdash; 2026</footer>
+</body>
+</html>
